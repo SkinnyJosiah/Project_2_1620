@@ -7,7 +7,7 @@ from PyQt6.QtMultimedia import QSoundEffect
 
 
 class CueSoundPlayer:
-    """Plays one .wav file per cue word,  for exmaple, FIRE -> fire.wav."""
+    """Plays one .wav file per cue word,  for example, FIRE -> fire.wav."""
 
     def __init__(self, sounds_folder: Path, words: list[str]) -> None:
         """Load a sound for every cue word.
@@ -38,7 +38,7 @@ class CueSoundPlayer:
     def file_name_for(word: str) -> str:
         """ Sound file name for a word.
 
-        :param word: A cue word, e.g. "FISH".
+        :param word: A cue word, like "FISH".
         :return: Its file name, i.e. fish.wav"."""
         
         return f"{word.lower()}.wav"
