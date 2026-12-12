@@ -1,12 +1,16 @@
-#main.py - starts quick draw
+""" Starts the game. """
 
-import QApplication form PyQt6.QtWidgets
-# window from game_window
+import sys
+from PyQt6.QtWidgets import QApplication
+from game_window import GameWindow
 
-def main():
-    # create QApplication
-    # create window object, title Quick Draw
-    # Show window
-    # start event loop
+def main() -> None:
+    """ Creates the application, shows the game window. Starts up the event loop """
     
-main()
+    application = QApplication(sys.argv)
+    window = GameWindow()
+    window.show()
+    application.exec()
+    
+if __name__ == "__main__":
+    main()
