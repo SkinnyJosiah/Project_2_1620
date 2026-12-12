@@ -2,7 +2,7 @@
 
 import csv
 import os
-import typing from Union
+from typing import Union
 
 COLOR_CHOICES = ("Red", "Blue", "Green", "Purple", "Yellow") # From Arduino LedColor Enum
 
