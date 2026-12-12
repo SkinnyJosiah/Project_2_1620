@@ -424,4 +424,3 @@ class GameWindow(QMainWindow, Ui_MainWindow):
         
         label.setText(text)
         label.setStyleSheet(f"color: {color};")
-# im dead
